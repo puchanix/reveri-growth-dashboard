@@ -42,6 +42,7 @@ async function load(){
     kalent=data.kalent||[];
     kalentRuns=data.kalentRuns||[];
     lastLoadedAt=new Date();
+    lastError=null;
     render();
     return;
    }catch(e){
